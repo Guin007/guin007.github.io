@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dharmaraj Guin | Data, Product &amp; Delivery Analyst</title>
+<meta name="description" content="Senior Innovation Analyst with an M.Sc. in Physics. Data analytics, AI/ML, requirements, Agile delivery and Lean improvement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opt,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7FA; --surface:#FFFFFF; --ink:#10243E; --muted:#4F6075; --line:#D9E0E9;
+  --blue:#1F4E8C; --blue-soft:#E6EEF8; --gold:#B7791F;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0D1726;--surface:#14233A;--ink:#EAF0F8;--muted:#A3B3C7;--line:#263A57;--blue:#7DAAE6;--blue-soft:#1B3354;--gold:#E0A94A;color-scheme:dark}
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,5.4vw,3.6rem);max-width:17ch}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:28px}
+h3{font-size:1.2rem}
+p{margin:0 0 14px;max-width:68ch}
+
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font-family:var(--serif);font-weight:600;font-size:1.1rem;color:var(--ink);text-decoration:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+.nav ul a{color:var(--muted);text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+@media(max-width:720px){.nav ul{display:none}}
+
+.hero{padding:72px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center}
+.hero .lead{font-size:1.2rem;color:var(--muted);margin:22px 0 28px;max-width:52ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--blue);font-size:.98rem}
+.btn.primary{background:var(--blue);color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.primary{color:#0D1726}}
+.btn.ghost{color:var(--blue);background:transparent}
+.btn:hover{filter:brightness(1.08)}
+
+.ledger{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:6px;padding:8px 24px}
+.ledger dl{margin:0}
+.ledger div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.96rem}
+.ledger div:last-child{border-bottom:0}
+.ledger dt{color:var(--muted)}
+.ledger dd{margin:0;font-weight:500}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:36px}.hero{padding:48px 0}}
+
+section{padding:64px 0;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cap{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:4px;padding:24px}
+.cap h3{margin-bottom:10px}
+.cap p{margin:0;color:var(--muted);font-size:.98rem}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+
+.job{display:grid;grid-template-columns:200px 1fr;gap:32px}
+.job .when{color:var(--muted);font-size:.95rem}
+.job .when strong{display:block;color:var(--ink);font-weight:600}
+.job ul{margin:14px 0 0;padding-left:20px}
+.job li{margin-bottom:8px;max-width:68ch}
+@media(max-width:720px){.job{grid-template-columns:1fr;gap:10px}}
+
+.case{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:28px;margin-bottom:20px}
+.case h3{margin-bottom:6px}
+.case .tag{color:var(--gold);font-weight:600;font-size:.9rem;margin-bottom:12px}
+.case p{color:var(--muted);margin-bottom:10px}
+.case p strong{color:var(--ink)}
+
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 48px}
+.skills h3{font-size:1.05rem;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--blue-soft);color:var(--ink);padding:5px 12px;border-radius:4px;font-size:.9rem}
+@media(max-width:720px){.skills{grid-template-columns:1fr}}
+
+.contact{background:var(--ink);color:#fff;border-top:0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{background:var(--surface);color:var(--ink)}}
+.contact h2{color:inherit}
+.contact p{color:inherit;opacity:.85}
+.contact a{color:inherit}
+.contact .links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px;font-weight:500}
+footer{padding:24px 0;font-size:.9rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Dharmaraj Guin</a>
+    <ul>
+      <li><a href="#work">What I do</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#cases">Selected work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>I turn data and delivery discipline into business decisions.</h1>
+        <p class="lead">Senior Innovation Analyst with a physics background. I combine analytics, AI/ML, clear requirements and Agile delivery to help teams ship the right thing, faster and with less waste.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Work with me</a>
+          <a class="btn ghost" href="Dharmaraj-Guin-CV.pdf">Download CV</a>
+        </div>
+      </div>
+      <aside class="ledger" aria-label="Profile summary">
+        <dl>
+          <div><dt>Role</dt><dd>Senior Innovation Analyst, Nucleus Software</dd></div>
+          <div><dt>Focus</dt><dd>Benchmarking, data strategy, requirement solutioning</dd></div>
+          <div><dt>Education</dt><dd>M.Sc. Physics, RKMVERI, Belur</dd></div>
+          <div><dt>Based in</dt><dd>Noida, India</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <div class="cols">
+        <article class="cap">
+          <h3>Analytics and AI/ML</h3>
+          <p>Python, SQL and advanced Excel to benchmark, model and explain. I build analysis that leadership can act on, and automate the repetitive reporting around it.</p>
+        </article>
+        <article class="cap">
+          <h3>Requirements and solutioning</h3>
+          <p>I turn business needs into clear requirements, user stories and test cases, then work with stakeholders until everyone agrees on what “done” means.</p>
+        </article>
+        <article class="cap">
+          <h3>Agile delivery and Lean</h3>
+          <p>Scrum and Kanban, sprint tracking and effort estimation, plus Lean practices that make work visible and remove waste from the process.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="when"><strong>Nucleus Software Exports Ltd</strong>Noida<br>July 2023 to present</div>
+        <div>
+          <h3>Senior Innovation Analyst</h3>
+          <ul>
+            <li>Lead benchmarking and data strategy work that supports product and technology decisions.</li>
+            <li>Run requirement solutioning with business and technical stakeholders, from discovery to acceptance.</li>
+            <li>Plan sprints, track progress and estimate effort across Scrum and Kanban workflows.</li>
+            <li>Test APIs and functionality with Postman to catch issues before release.</li>
+            <li>Automate recurring reports and processes with Excel VBA and Python.</li>
+            <li>Piloted Lean in the company to improve how work flows through the team.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <article class="case">
+        <h3>Lean pilot in a software organisation</h3>
+        <div class="tag">Process improvement</div>
+        <p><strong>Problem.</strong> Work moved through the team with hidden waiting time and unclear priorities.</p>
+        <p><strong>Approach.</strong> I introduced Lean and Kanban practices on a pilot basis: visualising work, limiting work in progress and reviewing flow regularly.</p>
+        <p><strong>Result.</strong> Add your measured outcome here, for example cycle time or delivery predictability.</p>
+      </article>
+      <article class="case">
+        <h3>Reporting automation with VBA and Python</h3>
+        <div class="tag">Analytics and automation</div>
+        <p><strong>Problem.</strong> Recurring reports took manual effort and were prone to errors.</p>
+        <p><strong>Approach.</strong> I automated data collection, cleaning and report generation using Excel VBA, with Python and SQL for heavier processing.</p>
+        <p><strong>Result.</strong> Add the hours saved or error reduction here.</p>
+      </article>
+      <article class="case">
+        <h3>Benchmarking and data strategy</h3>
+        <div class="tag">Insight for decisions</div>
+        <p><strong>Problem.</strong> Teams needed an evidence-based view of how products and practices compare.</p>
+        <p><strong>Approach.</strong> I structured the benchmarking, analysed the data and presented findings and recommendations to stakeholders.</p>
+        <p><strong>Result.</strong> Add the decision or outcome this supported.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Data and AI</h3><ul class="chips"><li>Python</li><li>SQL</li><li>Machine learning</li><li>Statistics</li><li>Forecasting</li></ul></div>
+        <div><h3>Excel and automation</h3><ul class="chips"><li>Advanced Excel</li><li>VBA</li><li>Reporting automation</li></ul></div>
+        <div><h3>Delivery</h3><ul class="chips"><li>Agile</li><li>Scrum</li><li>Kanban</li><li>Lean</li><li>Sprint tracking</li><li>Effort estimation</li><li>Project management</li></ul></div>
+        <div><h3>Business and quality</h3><ul class="chips"><li>Requirement analysis</li><li>Stakeholder management</li><li>Benchmarking</li><li>Testing</li><li>Postman</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="job">
+        <div class="when"><strong>2021 to 2023</strong>Belur, Kolkata</div>
+        <div>
+          <h3>M.Sc. Physics</h3>
+          <p>Ramakrishna Mission Vivekananda Educational and Research Institute (RKMVERI). A strong grounding in mathematics, modelling and structured problem solving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let’s talk</h2>
+      <p>I’m open to Business Analyst, Product, Data Analyst and Delivery roles in technology and fintech. Send a message and I’ll reply promptly.</p>
+      <div class="links">
+        <a href="mailto:rajguin2000@gmail.com">rajguin2000@gmail.com</a>
+        <a href="https://www.linkedin.com/in/guindharmarajphysics" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/guin007" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Dharmaraj Guin</div></footer>
+</body>
+</html>
